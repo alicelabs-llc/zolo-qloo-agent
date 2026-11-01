@@ -28,8 +28,12 @@ No API key reaches the browser. User text and recent conversation are processed 
 ## Hackathon-period changes
 Zolo existed before this event. The hackathon branch added Qloo discovery. The completion adds an independent lightweight Worker entrypoint, real model binding, conversational intent extraction and clarification, follow-up context, a unified text/voice interface, visible tool provenance, optional manual controls, playback, request validation and reproducible tests. No claim is made that the pre-existing assistant was created during the event.
 
+## Ghost in the Machine
+
+Zolo existed before this event. The ghost was already living in the machine; the Qloo discovery module built during the challenge window (repo created 2026-10-29, verified 2026-10-28) gave it a new sense: taste. And the séance reading comes from the cultural record itself - Qloo's graph encodes what audiences loved across decades, so every recommendation is the taste of the past pointing the living toward the next thing to love.
+
 ## Submission status
-Demo deployed and source prepared. Devpost submission is NOT confirmed. Public source: https://github.com/alicelabs-llc/zolo-qloo-agent (MIT). No credentials are included.
+Demo deployed and source public: https://github.com/alicelabs-llc/zolo-qloo-agent (MIT). No credentials are included. Submitted to the Qloo hackathon (Devpost: zolo-x-qloo-good-taste-travels) and entered in the DEV Hacktoberfest Open-Source AI Challenge, Week 4 "Ghost in the Machine" (2026-11-01).
 
 ## License
 MIT — see LICENSE. Cloudflare's selected model and Qloo's API/data remain subject to their respective provider terms. They are not relicensed by this repository.
