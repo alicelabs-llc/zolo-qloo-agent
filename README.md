@@ -2,6 +2,12 @@
 
 Live demo: https://zolo-qloo-hackathon.eddyflores100.workers.dev/taste
 
+## Try it with one prompt
+
+In the [hackathon demo](https://zolo-qloo-hackathon.eddyflores100.workers.dev/taste), ask **“I love Radiohead. Find me movies.”** Check that it resolved the right artist first, then inspect the two Qloo tool steps. The cards are results from Qloo; the prose is a model summary. During the October 2026 demo, the cards included *Children of Men*, *Being John Malkovich* and *Moon*. Live results can change, and the hosted demo depends on provider access.
+
+To see the request flow without provider credentials, run `npm test` from a checkout with Node.js 22.19 or later. It uses fixture responses; it is not a live availability check. If you find a confusing match, share the prompt and the resolved seed in [Issues](https://github.com/alicelabs-llc/zolo-qloo-agent/issues), without personal data.
+
 ## Problem and behavior
 People know what they like but may not know where to explore next. Zolo accepts natural-language requests, resolves a favorite with Qloo Search, queries Qloo Insights, and displays real returned entities. Workers AI extracts intent and summarizes the evidence. Follow-ups include the last six messages. The user can instead choose categories manually, dictate input, and play a spoken summary.
 
